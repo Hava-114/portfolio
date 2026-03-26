@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bhavadharani P | Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: radial-gradient(circle at 20% 30%, rgba(56,189,248,0.15), transparent 40%),
+                  radial-gradient(circle at 80% 70%, rgba(99,102,241,0.15), transparent 40%),
+                  #020617;
+      color: #e2e8f0;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      width: 200%;
+      height: 200%;
+      background: radial-gradient(circle, rgba(56,189,248,0.08) 0%, transparent 60%);
+      animation: moveGlow 20s linear infinite;
+      z-index: -1;
+    }
+
+    @keyframes moveGlow {
+      0% { transform: translate(0,0); }
+      50% { transform: translate(-25%, -25%); }
+      100% { transform: translate(0,0); }
+    }
+
+    header {
+      text-align: center;
+      padding: 100px 20px;
+    }
+
+    h1 {
+      font-size: 3rem;
+      font-weight: 700;
+      background: linear-gradient(90deg, #38bdf8, #6366f1);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .tagline {
+      color: #94a3b8;
+      margin-top: 12px;
+      font-size: 1.1rem;
+    }
+
+    header p:last-child {
+      margin-top: 10px;
+      color: #cbd5f5;
+    }
+
+    section {
+      padding: 70px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      margin-bottom: 25px;
+      font-size: 1.6rem;
+      color: #38bdf8;
+      border-left: 4px solid #38bdf8;
+      padding-left: 10px;
+    }
+
+    .card {
+      background: rgba(30,41,59,0.6);
+      backdrop-filter: blur(12px);
+      padding: 20px;
+      margin: 20px 0;
+      border-radius: 16px;
+      border: 1px solid rgba(148,163,184,0.1);
+      transition: all 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-8px) scale(1.01);
+      box-shadow: 0 10px 30px rgba(56,189,248,0.15);
+    }
+
+    .skills span {
+      display: inline-block;
+      background: rgba(51,65,85,0.6);
+      margin: 6px;
+      padding: 10px 14px;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      border: 1px solid rgba(148,163,184,0.1);
+      transition: 0.3s;
+    }
+
+    .skills span:hover {
+      background: rgba(56,189,248,0.2);
+      transform: scale(1.05);
+    }
+
+    a { color: #38bdf8; text-decoration: none; }
+    a:hover { color: #7dd3fc; }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #64748b;
+      font-size: 0.9rem;
+    }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Bhavadharani P</h1>
+  <p class="tagline">Aspiring Software Engineer | Flutter & AI Enthusiast</p>
+  <p>I build scalable, user-focused mobile and AI-driven applications.</p>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <p>I am an aspiring software engineer with strong expertise in Flutter app development, AI systems, and full-stack technologies. With hands-on internship experience and multiple real-world projects, I focus on building scalable, efficient, and user-centric applications that solve meaningful problems.</p>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="card">
+    <h3>B.E. Computer Science & Engineering</h3>
+    <p>Chennai Institute of Technology (2024 – 2028)</p>
+  </div>
+  <div class="card">
+    <h3>B.Sc. Data Science and Applications</h3>
+    <p>IIT Madras (2025 – 2029)</p>
+  </div>
+</section>
+
+<section>
+  <h2>Experience</h2>
+  <div class="card">
+    <h3>Flutter Developer Intern</h3>
+    <p><strong>Yaash Company | Nov 2025 – Jan 2026</strong></p>
+    <p>Worked in a cross-functional team to design and develop a Flutter-based project management application. Improved backlog tracking and sprint execution workflows by implementing scalable UI components and efficient architecture patterns. Contributed to real-world production-level development and team collaboration.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>Flutter</span><span>React Native</span><span>Python</span><span>Firebase</span>
+    <span>Machine Learning</span><span>Cloud Computing</span><span>Git</span><span>Generative AI</span>
+  </div>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <div class="card">
+    <h3>Scrum App (Flutter)</h3>
+    <p>Developed a full-featured Scrum management application to streamline sprint planning, backlog tracking, and team collaboration. Implemented MVVM architecture and REST API integration for scalability and maintainability.</p>
+  </div>
+  <div class="card">
+    <h3>FuelMap – Real-Time Fuel Tracking</h3>
+    <p>Built a cross-platform app using React Native integrated with IoT hardware. Designed an Arduino-based system with sensors and LoRa modules for long-range monitoring. Used Firebase and OpenStreetMap for real-time geolocation tracking.</p>
+  </div>
+  <div class="card">
+    <h3>Sikshya Setu (AI Learning System)</h3>
+    <p>Architected a locally running AI tutoring system using LLMs to provide offline learning support. Focused on solving rural connectivity challenges with real-time personalized assistance.</p>
+  </div>
+  <div class="card">
+    <h3>k-anonymist (AI Privacy System)</h3>
+    <p>Worked on an AI-based privacy system using Elasticsearch to model demographic data and enable real-time risk scoring for automated HIPAA/GDPR compliance.</p>
+  </div>
+</section>
+
+<section>
+  <h2>Achievements</h2>
+  <div class="card">
+    <p>🥉 Secured Third Prize in SheCode Hackathon (GUVI, 2025)</p>
+    <p>🏆 Finalist – TechNova Competition for innovative project development</p>
+    <p>🏆 Finalist – Cryptera Hackathon for technical excellence and innovation</p>
+  </div>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p>Email: hava.dharani.114@gmail.com</p>
+  <p>Phone: +91 6382882202</p>
+  <p><a href="https://github.com/Hava-114">GitHub</a></p>
+</section>
+
+<footer>
+  <p>© 2026 Bhavadharani P</p>
+</footer>
+
+</body>
+</html>
